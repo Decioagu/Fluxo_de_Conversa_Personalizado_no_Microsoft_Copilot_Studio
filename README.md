@@ -8,7 +8,7 @@
 
 Ao "Criar" um "Agente" é possível optar por criar do zero ou algum modelo já existente:
 
-![alt text](IMAGEM_01.png)
+![IMAGEM 01](IMAGEM_01.png)
 ---
 
 Criação de "Agente":
@@ -116,33 +116,154 @@ Exemplo de estrutura de "Tópico Sistema":
 
 - O tópico de sistema “Conversation Start” no Copilot Studio é o responsável por iniciar a conversa do "Agente" com o usuário.
 
-![alt text](IMAGEM_17.png)
+![IMAGEM 17](IMAGEM_17.png)
 
 - Personalizando mensagem do tópico “Conversation Start”
 
-![alt text](IMAGEM_18.png)
+![IMAGEM 18](IMAGEM_18.png)
 
 - Realização de teste do "Agente" (mensagem personalizada do tópico “Conversation Start”)
 
-![alt text](IMAGEM_19.png)
+![IMAGEM 19](IMAGEM_19.png)
 
 - O tópico de sistema “Conversational boosting” no Copilot Studio é o responsável por responder conteúdo de fontes externas de conhecimento e dar respostas mais completas quando o "Agente" não encontra a resposta em seus "Tópicos Personalizados".
 
-![alt text](IMAGEM_20.png)
+![IMAGEM 20](IMAGEM_20.png)
 
 - Gatinho
 - Criar respostas generativas
-    - IA generativa (Copilot) para redigir uma resposta personalizada ao usuário, quando o "Agente" não encontra a resposta em seus "Tópicos Personalizados".
+    - Resposta generativa é o uso da IA (Inteligencia Artificial) para redigir uma resposta personalizada ao usuário, quando o "Agente" não encontra a resposta em seus "Tópicos Personalizados".
 
-![alt text](IMAGEM_21.png)
+![IMAGEM 21](IMAGEM_21.png)
 
 - É possível manipular a IA generativa conforme “Fontes de dados”, permitindo que o desenvolvedor direcione onde a IA pode buscar as informações que usará para gerar as respostas.
+- Em "Fontes de conhecimento" é possível o desenvolvedor prioriza a IA a buscar respostas em fontes de base de dados já existente para montar as respostas generativas.
 
-![alt text](IMAGEM_22.png)
+![IMAGEM 22](IMAGEM_22.png)
 
-- Personalizando mensagem do tópico “Conversational boosting”
+- "Pesquisa na Web" permite que o agente busque informações em sites públicos da internet quando não encontrar nada nas suas fontes internas.
+- "Dados clássicos" permite que IA usar seus conhecimentos gerais, exemplos ChatGPT ou Copilot da Microsoft.
+- "Nível de moderação de conteúdo" controla o quanto a IA deve filtrar conteúdos sensíveis ou inadequados antes de responder.
 
+![IMAGEM 23](IMAGEM_23.png)
 
+- Ainda em "Nível de moderação de conteúdo" é possível inserir um prompt de comando, que consiste em uma instrução, pergunta ou texto enviado para o modelo de IA para execução de uma tarefa ou resposta.
 
-- Mensagem personalizada
+![IMAGEM 24](IMAGEM_24.png)
+
+-  Também é possível customizar mensagens, perguntas e ações conforme o cenário.
+
+![IMAGEM 25](IMAGEM_25.png)
+
+![IMAGEM 26](IMAGEM_26.png)
+---
+---
+
+## Após configurações do "Agente" segue teste de sua funcionalidade:
+
+- Ao iniciar o teste já reconheço o tópico “Conversation Start” personalizado.
+
+![TESTE 01](TESTE_01.png)
+
+- Iniciando o teste com texto sem sentido, para ver resposta da IA (Inteligencia Artificial)
+
+![TESTE 02](TESTE_02.png)
+
+- Persisto no teste em realizar uma pergunta textualmente coerente porem fora do arquétipo (modelo) de "Agencia de viagens Decio" e o que eu pude perceber que a inteligencia artificial veio a recorrer ao documento do "Fluxo de Funcionamento Para Cadastramento de Pacotes de Viagem.docx" armazenado em "Conhecimento" do "Agente"
+
+Arquivo em texto docx: [Fluxo de Funcionamento Para Cadastramento de Pacotes de Viagem](<Fluxo de Funcionamento para Cadastramento de Pacotes de Viagem.docx>)
+
+![TESTE 03](TESTE_03.png)
+
+- Ao solicitar cadastramento de nome, foi disparado um dos gatilhos do tópico personalizado "Cadastro"
+
+![TESTE 04](TESTE_04.png)
+
+- Ainda em "Cadastro" o mesmo foi remetido na pergunta do CPF onde foi imposta uma regra para cadastramento do mesmo, possibilitando o cadastramento de somente 11 dígitos numéricos
+
+![TESTE 05](TESTE_05.png)
+
+- O teste foi correspondido com sucesso pos o número do CPF não correspondia com a regra
+
+![TESTE 06](TESTE_06.png)
+
+- Em seguida foi imposto um número fictício de CPF onde correspondia com os 11 dígitos numéricos e com adicional de pontuação de "." e "-", o mesmo foi registrado com sucesso
+
+![TESTE 07](TESTE_07.png)
+
+- Para quebra de expectativas impus ao "Agente" uma nova expressão fora do arquétipo (modelo) de "Agencia de viagens Decio" para testar o comportamento da IA configurada no tópico "Conversational boosting"
+
+![TESTE 08](TESTE_08.png)
+
+- Mais uma vez o mesmo o mesmo aparentemente recorreu ao "Fluxo de Funcionamento Para Cadastramento de Pacotes de Viagem.docx"
+
+Arquivo em texto docx: [Fluxo de Funcionamento Para Cadastramento de Pacotes de Viagem](<Fluxo de Funcionamento para Cadastramento de Pacotes de Viagem.docx>)
+
+![TESTE 09](TESTE_09.png)
+
+- Fluxo de Funcionamento Para Cadastramento de Pacotes de Viagem conforme arquivo DOCX
+
+Arquivo em texto docx: [Fluxo de Funcionamento Para Cadastramento de Pacotes de Viagem](<Fluxo de Funcionamento para Cadastramento de Pacotes de Viagem.docx>)
+
+![TESTE 10](TESTE_10.png)
+
+- Ao sugerir informações, sou novamente orientado conforme "Fluxo de Funcionamento Para Cadastramento de Pacotes de Viagem.docx"
+
+Arquivo em texto docx: [Fluxo de Funcionamento Para Cadastramento de Pacotes de Viagem](<Fluxo de Funcionamento para Cadastramento de Pacotes de Viagem.docx>)
+
+![TESTE 11](TESTE_11.png)
+
+- Fiz uma pergunta de sobre carro (fora do arquétipo) com a palavra viajar (dentro do arquétipo) para testar coerência de IA
+
+![TESTE 12](TESTE_12.png)
+
+- Ao solicitar realizar um pacote, foi disparado um dos gatilhos do tópico personalizado "Cadastro de Pacote de Viagem"
+
+![TESTE 13](TESTE_13.png)
+
+- Optei por selecionar Minas Gerais onde havia criado um loop
+
+![TESTE 14](TESTE_14.png)
+
+- Veja estrutura do loop em tópico "Cadastro de Pacote de Viagem"
+
+![TESTE 99](TESTE_99.png)
+
+- Selecionando a opção "Rio de Janeiro" o fluxo segue conforme determinado para o tópico de "Cadastro", onde é solicitado "Nome" e "CPF".
+
+![TESTE 15](TESTE_15.png)
+
+- Novamente foi testado os dígitos para cadastramento do CPF
+
+![TESTE 16](TESTE_16.png)
+
+- Desta vez ao inserir somente número o mesmo foi reconhecido e cadastrado, a AI incrementou no cadastro contato (telefone ou email) algo não solicitado no tópico "Cadastro", porem descrito no roteiro do "Fluxo de Funcionamento Para Cadastramento de Pacotes de Viagem.docx"
+
+Arquivo em texto docx: [Fluxo de Funcionamento Para Cadastramento de Pacotes de Viagem](<Fluxo de Funcionamento para Cadastramento de Pacotes de Viagem.docx>)
+
+![TESTE 17](TESTE_17.png)
+
+- Adicionei caracteres sem sentido esperando um erro na nova variável "contato (telefone ou email)", porem era sempre remetido para "Fluxo de Funcionamento Para Cadastramento de Pacotes de Viagem.docx"
+
+![TESTE 18](TESTE_18.png)
+
+- Para simular um erro, foi necessário criar um gatilho simulação de erro para a entrada do tópico "Conversational boosting"
+
+![TESTE 19](TESTE_19.png)
+
+- Ainda assim fui remetido a uma explicação com basa no "Fluxo de Funcionamento Para Cadastramento de Pacotes de Viagem.docx"
+
+Arquivo em texto docx: [Fluxo de Funcionamento Para Cadastramento de Pacotes de Viagem](<Fluxo de Funcionamento para Cadastramento de Pacotes de Viagem.docx>)
+
+![TESTE 20](TESTE_20.png)
+
+- E posterior mente ao próprio documento
+
+![TESTE 21](TESTE_21.png)
+
+- Por restringir o "Agente" a consultar a base de conhecimento "Fluxo de Funcionamento Para Cadastramento de Pacotes de Viagem.docx", na pratica diminuiu as chaces de erro de resposta, porem tornou a experiencia muito repetitiva ao mesmo tempo que muito coerente.
+
+Arquivo em texto docx: [Fluxo de Funcionamento Para Cadastramento de Pacotes de Viagem](<Fluxo de Funcionamento para Cadastramento de Pacotes de Viagem.docx>)
+
+![TESTE 22](TESTE_22.png)
 
