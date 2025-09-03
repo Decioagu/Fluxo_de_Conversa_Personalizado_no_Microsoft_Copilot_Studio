@@ -197,8 +197,6 @@ Arquivo em texto docx: [Fluxo de Funcionamento Para Cadastramento de Pacotes de 
 
 - Mais uma vez o mesmo o mesmo aparentemente recorreu ao "Fluxo de Funcionamento Para Cadastramento de Pacotes de Viagem.docx"
 
-Arquivo em texto docx: [Fluxo de Funcionamento Para Cadastramento de Pacotes de Viagem](<Fluxo de Funcionamento para Cadastramento de Pacotes de Viagem.docx>)
-
 ![TESTE 09](TESTE_09.png)
 
 - Fluxo de Funcionamento Para Cadastramento de Pacotes de Viagem conforme arquivo DOCX
@@ -213,7 +211,7 @@ Arquivo em texto docx: [Fluxo de Funcionamento Para Cadastramento de Pacotes de 
 
 ![TESTE 11](TESTE_11.png)
 
-- Fiz uma pergunta de sobre carro (fora do arquétipo) com a palavra viajar (dentro do arquétipo) para testar coerência de IA
+- Fiz uma pergunta de sobre carro (fora do arquétipo) com a palavra viajar (dentro do arquétipo) para testar coerência da IA (Inteligencia Artificial)
 
 ![TESTE 12](TESTE_12.png)
 
